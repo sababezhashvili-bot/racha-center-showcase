@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>რაჭა ცენტრი — კვებისა და ტურიზმის ცენტრი · ამბროლაური</title>
+<meta name="description" content="ამბროლაურის ცენტრში, მდ. რიონის სანაპიროზე მდებარე კვებისა და ტურიზმის ცენტრი (633 მ² შიდა + 370 მ² ტერასა) — ინტერაქტიული 3D მოდელი, ფართების განაწილება და რენდერები.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Georgian:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+<script type="importmap">
+{
+  "imports": {
+    "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+    "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+  }
+}
+</script>
+</head>
+<body>
+
+<!-- ══════════════ NAV ══════════════ -->
+<header class="site-nav" id="siteNav">
+  <a class="nav-brand" href="#top">
+    <span class="brand-mark"></span>
+    <span class="brand-text">რაჭა<em>ცენტრი</em></span>
+  </a>
+  <nav class="nav-links" id="navLinks">
+    <a href="#overview" class="pill-link">მიმოხილვა</a>
+    <a href="#model" class="pill-link">3D მოდელი</a>
+    <a href="#spaces" class="pill-link">ფართები</a>
+    <a href="#plans" class="pill-link">გეგმები</a>
+    <a href="#gallery" class="pill-link">გალერეა</a>
+  </nav>
+  <a href="#contact" class="btn-pill btn-dark nav-cta">დაგვიკავშირდით</a>
+  <button class="nav-burger" id="navBurger" aria-label="მენიუ"><span></span><span></span><span></span></button>
+</header>
+
+<!-- ══════════════ HERO ══════════════ -->
+<section class="hero" id="top">
+  <img class="hero-bg" src="assets/img/plaza-dusk.png" alt="ცენტრის ეზო საღამოს — მთავარი რენდერი" fetchpriority="high">
+  <div class="hero-veil"></div>
+  <div class="hero-grid">
+    <div class="hero-main glass-card">
+      <p class="eyebrow">ამბროლაური · მდ. რიონის სანაპირო</p>
+      <h1>რაჭის კვებისა და<br>ტურიზმის ცენტრი</h1>
+      <p class="hero-sub">ერთი შენობა — რვა ფუნქცია: რესტორანი, სავაჭრო სივრცეები, ჩაის სადეგუსტაციო, ტურისტული ჰაბი და გასართობი ცენტრი მდინარის პირას.</p>
+      <div class="hero-actions">
+        <a href="#model" class="btn-pill btn-accent">3D მოდელის ნახვა</a>
+        <a href="#spaces" class="btn-pill btn-light">ფართების ზონები</a>
+        <button class="btn-pill btn-dark" id="heroTour">▶ გიდის ტური</button>
+      </div>
+    </div>
+    <div class="hero-side">
+      <div class="glass-card stat-card"><span class="stat-num">633</span><span class="stat-label">მ² შიდა ფართი</span></div>
+      <div class="glass-card stat-card"><span class="stat-num">8</span><span class="stat-label">ფუნქციური ზონა</span></div>
+      <div class="glass-card stat-card"><span class="stat-num">370</span><span class="stat-label">მ² ღია ტერასა</span></div>
+    </div>
+  </div>
+</section>
+
+<main>
+
+<!-- ══════════════ 01 · მიმოხილვა ══════════════ -->
+<section class="section" id="overview">
+  <div class="section-head">
+    <span class="section-index">01</span>
+    <div>
+      <p class="eyebrow">პროექტის მიმოხილვა</p>
+      <h2>სივრცეების ფუნქციურობა</h2>
+    </div>
+  </div>
+  <div class="overview-grid">
+    <article class="overview-text">
+      <p class="lead">ამბროლაურის ცენტრში, მდინარე რიონის სანაპიროზე მდებარე შენობა გადაიქცევა ქალაქის ახალ შემაკავშირებელ წერტილად — ადგილად, სადაც ერთმანეთს ხვდება ადგილობრივი მეწარმე, ტურისტი და მუნიციპალიტეტი.</p>
+      <p>პროექტი ორ დონეზე ნაწილდება. <strong>-2 სართული</strong> (463 მ²) მთლიანად სავაჭრო-კვების ფუნქციას ეთმობა: ორი სპორტული მაღაზია, მცირე კვების ობიექტი, ღვინის ბარი და მთავარი რესტორნის სივრცე. <strong>-1 სართული</strong> (170 მ² შიდა) აერთიანებს რესტორნის მცირე ზონასა და გასართობ ცენტრს, რომელიც პირდაპირ უკავშირდება 370 მ² ღია ტერასას მდინარის ხედით.</p>
+      <p>გარე სივრცე — ტერასა, ამფითეატრი და სანაპირო პრომენადი — შენობას აკავშირებს მდინარესთან და ქალაქის მთავარ მოედანთან.</p>
+    </article>
+    <aside class="spec-card">
+      <h3>ძირითადი მონაცემები</h3>
+      <dl class="spec-list">
+        <div><dt>მდებარეობა</dt><dd>ამბროლაური, რაჭა</dd></div>
+        <div><dt>ფუნქცია</dt><dd>კვება · ვაჭრობა · ტურიზმი</dd></div>
+        <div><dt>-2 სართული</dt><dd>463 მ² შიდა</dd></div>
+        <div><dt>-1 სართული</dt><dd>170 მ² შიდა</dd></div>
+        <div><dt>ღია ტერასა</dt><dd>370 მ²</dd></div>
+        <div><dt>ფუნქციური ზონა</dt><dd>8</dd></div>
+        <div><dt>გარემო</dt><dd>მდ. რიონი · საბაზრო პრომენადი</dd></div>
+      </dl>
+    </aside>
+  </div>
+</section>
+
+<!-- ══════════════ 02 · 3D მოდელი ══════════════ -->
+<section class="section section-full" id="model">
+  <div class="section-head in-pad">
+    <span class="section-index">02</span>
+    <div>
+      <p class="eyebrow">ინტერაქტიული მოდელი · სამი ხედვის რეჟიმი</p>
+      <h2>3D მოდელი</h2>
+    </div>
+  </div>
+
+  <div class="viewer-wrap" id="viewerWrap">
+    <div class="viewer-canvas" id="viewerCanvas" aria-label="შენობის ინტერაქტიული 3D მოდელი">
+      <div class="viewer-loader" id="viewerLoader"><span class="spinner"></span>იტვირთება ამბროლაურის 3D პროექტი…</div>
+    </div>
+    <div class="pin-layer" id="pinLayer"></div>
+
+    <!-- mode switch (hut-style segmented pill) -->
+    <div class="mode-switch" id="modeSwitch" role="tablist" aria-label="ხედვის რეჟიმი">
+      <button class="mode-btn" data-mode="outline" role="tab">კონტური</button>
+      <button class="mode-btn" data-mode="zoning" role="tab">ზონირება</button>
+      <button class="mode-btn" data-mode="materials" role="tab">მასალები</button>
+      <button class="mode-btn is-on" data-mode="realistic" role="tab">რეალისტური</button>
+    </div>
+
+    <!-- left vertical toolbar -->
+    <div class="side-tools">
+      <button class="tool-btn is-on" id="btnRotate" title="ავტო-ბრუნვა" aria-label="ავტო-ბრუნვა">⟳</button>
+      <button class="tool-btn" id="btnReset" title="ხედის დაბრუნება" aria-label="ხედის დაბრუნება">⌂</button>
+      <button class="tool-btn is-on" id="btnPins" title="ზონების მაჩვენებლები" aria-label="ზონების მაჩვენებლები">◉</button>
+      <button class="tool-btn" id="btnTour" title="გიდის ტური" aria-label="გიდის ტური">▶</button>
+      <button class="tool-btn" id="btnFull" title="სრულ ეკრანზე" aria-label="სრულ ეკრანზე">⛶</button>
+      <button class="tool-btn" id="btnEdit" title="ზონების რედაქტირება" aria-label="ზონების რედაქტირება">✎</button>
+    </div>
+
+    <!-- edit toolbar (shown in edit mode) -->
+    <div class="edit-bar" id="editBar" hidden>
+      <span class="edit-hint">აირჩიე კუბი · </span>
+      <button class="btn-pill btn-edit is-on" data-gizmo="translate">↔ გადატანა</button>
+      <button class="btn-pill btn-edit" data-gizmo="scale">⤢ ზომა</button>
+      <button class="btn-pill btn-edit" data-gizmo="rotate">⟲ ბრუნვა</button>
+      <button class="btn-pill btn-edit" id="editExport">💾 ექსპორტი</button>
+      <button class="btn-pill btn-edit btn-edit-reset" id="editReset">↺ საწყისი</button>
+    </div>
+
+    <!-- bottom hint -->
+    <div class="hint-chip" id="hintChip">✥ 360° · დაატრიალეთ მაუსით · დააწკაპუნეთ ზონაზე</div>
+
+    <!-- tour progress -->
+    <div class="tour-bar" id="tourBar" hidden>
+      <button class="tour-stop-btn" id="tourStop" aria-label="ტურის შეჩერება">✕</button>
+      <span class="tour-label" id="tourLabel">—</span>
+      <span class="tour-count" id="tourCount">1 / 9</span>
+    </div>
+
+    <!-- right properties panel (hut-style) -->
+    <aside class="props-panel" id="propsPanel">
+      <div class="props-head">
+        <span class="props-title">ფართები</span>
+        <span class="props-total" id="propsTotal">633 მ²</span>
+      </div>
+      <div class="zone-detail" id="zoneDetail" hidden>
+        <span class="zone-chip" id="zdChip">1</span>
+        <h3 id="zdName">—</h3>
+        <p class="zone-desc" id="zdDesc">—</p>
+        <dl class="spec-list compact">
+          <div><dt>ფართი</dt><dd id="zdArea">—</dd></div>
+          <div><dt>სართული</dt><dd id="zdFloor">—</dd></div>
+          <div><dt>ტიპი</dt><dd id="zdType">—</dd></div>
+          <div><dt>სტატუსი</dt><dd id="zdStatus">—</dd></div>
+        </dl>
+        <button class="btn-pill btn-light btn-sm" id="zdClear">✕ მონიშვნის მოხსნა</button>
+      </div>
+      <ul class="zone-list" id="zoneList"></ul>
+    </aside>
+  </div>
+</section>
+
+<!-- ══════════════ 03 · ფართების განაწილება ══════════════ -->
+<section class="section" id="spaces">
+  <div class="section-head">
+    <span class="section-index">03</span>
+    <div>
+      <p class="eyebrow">633 მ² შიდა + 370 მ² ტერასა · რვა ფუნქცია</p>
+      <h2>ფართების განაწილება</h2>
+    </div>
+  </div>
+
+  <div class="alloc-bar" id="allocBar" aria-label="ფართების განაწილების დიაგრამა"></div>
+  <div class="zone-cards" id="zoneCards"></div>
+
+  <figure class="scheme-fig">
+    <img loading="lazy" src="assets/img/zoning-scheme.png" alt="ტერიტორიის ზონირების სქემა ექსპლიკაციით">
+    <figcaption>ტერიტორიის ზონირების სქემა — გარე სივრცეების ექსპლიკაცია</figcaption>
+  </figure>
+</section>
+
+<!-- ══════════════ 04 · სართულის გეგმები ══════════════ -->
+<section class="section" id="plans">
+  <div class="section-head">
+    <span class="section-index">04</span>
+    <div>
+      <p class="eyebrow">სართულის გეგმები · PDF-დან</p>
+      <h2>გეგმები და ფართები</h2>
+    </div>
+  </div>
+
+  <div class="plan-tabs" id="planTabs" role="tablist"></div>
+
+  <div class="plan-stage">
+    <figure class="plan-view">
+      <img id="planImg" src="assets/img/plan-floor-2.png" alt="სართულის გეგმა" loading="lazy">
+      <figcaption id="planNote">—</figcaption>
+    </figure>
+    <aside class="plan-side">
+      <h3 id="planSideTitle">—</h3>
+      <ul class="plan-space-list" id="planSpaceList"></ul>
+      <p class="plan-side-note">დააწკაპუნე ფართზე — მოინიშნება 3D მოდელზე. ფერები აღებულია გეგმის PDF-დან.</p>
+    </aside>
+  </div>
+</section>
+
+<!-- ══════════════ 05 · გალერეა ══════════════ -->
+<section class="section" id="gallery">
+  <div class="section-head">
+    <span class="section-index">05</span>
+    <div>
+      <p class="eyebrow">რენდერები</p>
+      <h2>გალერეა</h2>
+    </div>
+  </div>
+  <div class="gallery-grid">
+    <figure class="g-item g-wide" data-full="assets/img/riverside-night.png">
+      <img loading="lazy" src="assets/img/riverside-night.png" alt="სანაპირო ღამით — ბაზრის დახლები მდინარის პირას">
+      <figcaption>სანაპირო პრომენადი · ბაზრის დახლები რიონის პირას</figcaption>
+    </figure>
+    <figure class="g-item" data-full="assets/img/plaza-night.png">
+      <img loading="lazy" src="assets/img/plaza-night.png" alt="ეზო ღამის განათებით">
+      <figcaption>ცენტრალური ეზო · საღამოს განათება</figcaption>
+    </figure>
+    <figure class="g-item" data-full="assets/img/market-day.png">
+      <img loading="lazy" src="assets/img/market-day.png" alt="ბაზრის დახლები დღისით">
+      <figcaption>საბაზრო პრომენადი · დამწყები მეწარმეების დახლები</figcaption>
+    </figure>
+    <figure class="g-item" data-full="assets/img/exterior-day.png">
+      <img loading="lazy" src="assets/img/exterior-day.png" alt="ფასადი დღისით">
+      <figcaption>მთავარი ფასადი · ღვინის მაღაზია და ვიტრაჟები</figcaption>
+    </figure>
+    <figure class="g-item" data-full="assets/img/exterior-corner.png">
+      <img loading="lazy" src="assets/img/exterior-corner.png" alt="კუთხის ხედი კაფეთი">
+      <figcaption>სამხრეთი კუთხე · კაფე და გარე მაგიდები</figcaption>
+    </figure>
+    <figure class="g-item" data-full="assets/img/saro-facade-golden.png">
+      <img loading="lazy" src="assets/img/saro-facade-golden.png" alt="SARO ოფისის ფასადი">
+      <figcaption>SARO ტურისტული ჰაბი · ოქროს საათი</figcaption>
+    </figure>
+    <figure class="g-item" data-full="assets/img/vr-zone.png">
+      <img loading="lazy" src="assets/img/vr-zone.png" alt="გასართობი ზონა — VR და ბილიარდი">
+      <figcaption>გასართობი ცენტრი · VR ზონა და საბილიარდო</figcaption>
+    </figure>
+    <figure class="g-item" data-full="assets/img/interior-restaurant.png">
+      <img loading="lazy" src="assets/img/interior-restaurant.png" alt="რესტორნის ინტერიერი">
+      <figcaption>რესტორანი · ინტერიერი</figcaption>
+    </figure>
+    <figure class="g-item" data-full="assets/img/interior-terrace-night.png">
+      <img loading="lazy" src="assets/img/interior-terrace-night.png" alt="ტერასა საღამოს">
+      <figcaption>გადახურული ტერასა · საღამო</figcaption>
+    </figure>
+    <figure class="g-item" data-full="assets/img/balcony-restaurant.png">
+      <img loading="lazy" src="assets/img/balcony-restaurant.png" alt="მეორე სართულის ტერასა ხედით">
+      <figcaption>მეორე სართული · ხედი პრომენადზე</figcaption>
+    </figure>
+    <figure class="g-item" data-full="assets/img/walkway.png">
+      <img loading="lazy" src="assets/img/walkway.png" alt="მოხრილი გასასვლელი">
+      <figcaption>შიდა გალერეა · მოხრილი პანდუსი</figcaption>
+    </figure>
+    <figure class="g-item g-wide" data-full="assets/img/facade-path.png">
+      <img loading="lazy" src="assets/img/facade-path.png" alt="ბილიკი ფასადის გასწვრივ">
+      <figcaption>ჩრდილოეთი ბილიკი · არსებული ხეების კორომი</figcaption>
+    </figure>
+    <figure class="g-item" data-full="assets/img/saro-office-night.png">
+      <img loading="lazy" src="assets/img/saro-office-night.png" alt="SARO ოფისი ღამით">
+      <figcaption>SARO ოფისი · სამუშაო სივრცე</figcaption>
+    </figure>
+    <figure class="g-item" data-full="assets/img/plaza-dusk.png">
+      <img loading="lazy" src="assets/img/plaza-dusk.png" alt="ეზო მწუხრისას">
+      <figcaption>ეზო მწუხრისას · შენობის მოხრილი ფასადი</figcaption>
+    </figure>
+  </div>
+</section>
+
+</main>
+
+<!-- ══════════════ FOOTER ══════════════ -->
+<footer class="site-footer" id="contact">
+  <div class="footer-card">
+    <div>
+      <p class="eyebrow">კონტაქტი</p>
+      <h2>პროექტის ოფისი</h2>
+      <p>ამბროლაური, რაჭა · საქართველო<br>info@rachacenter.ge</p>
+    </div>
+    <a href="mailto:info@rachacenter.ge" class="btn-pill btn-accent">მოგვწერეთ</a>
+  </div>
+  <p class="footer-fine">რაჭა ცენტრი · ამბროლაური · რენდერები კონცეპტუალურია · © 2026</p>
+</footer>
+
+<!-- lightbox -->
+<div class="lightbox" id="lightbox" hidden>
+  <button class="lightbox-close" id="lightboxClose" aria-label="დახურვა">✕</button>
+  <img id="lightboxImg" alt="გადიდებული რენდერი">
+</div>
+
+<script type="module" src="assets/js/app.js"></script>
+</body>
+</html>
